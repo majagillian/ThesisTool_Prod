@@ -1,0 +1,1 @@
+var e=e=>new URL(`teile/${e}/`,document.baseURI).href,t=e(`python`),n=e(`pdf`),r=e(`texterkennung`),i={corePath:r.slice(0,-1),langPath:r.slice(0,-1)};export{i,t as n,r,n as t};

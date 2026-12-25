@@ -1,0 +1,1 @@
+export{t as KOMMENTAR_ARTEN,n as STATUS,r as TextSeite}from"./TextSeite-Cs_nTB1J.js";
